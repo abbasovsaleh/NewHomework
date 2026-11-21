@@ -1,0 +1,14 @@
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/bin/Debug/net10.0/Lesson7
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/bin/Debug/net10.0/Lesson7.deps.json
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/bin/Debug/net10.0/Lesson7.runtimeconfig.json
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/bin/Debug/net10.0/Lesson7.dll
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/bin/Debug/net10.0/Lesson7.pdb
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.AssemblyInfoInputs.cache
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.AssemblyInfo.cs
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.csproj.CoreCompileInputs.cache
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.dll
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/refint/Lesson7.dll
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.pdb
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/Lesson7.genruntimeconfig.cache
+/Users/salehabbasov/Desktop/Homework1/Lesson7/Lesson7/obj/Debug/net10.0/ref/Lesson7.dll
